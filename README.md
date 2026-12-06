@@ -1,9 +1,5 @@
-반갑꼬리
-
-<br>
- 
 **Experiences**:
-- Owner @cursus-io
+- Maintainer @cursus-io
 - Member @ArgoProj, @Kubernetes
 - Backend Developer @banhala
 
