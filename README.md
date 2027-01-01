@@ -1,4 +1,4 @@
-Interested in distributed systems, database internals, and cloud native infrastructure.
+Interested in distributed systems, cloud-native infrastructure, and data pipelines.
 
 #### Experience:
 
@@ -19,7 +19,9 @@ Backend Developer, Advertising at ABLY Corp. (@banhala)
   - traced the issue to the query plan and added the sort column to the composite index. [#15250](https://github.com/argoproj/argo-workflows/pull/15250)
 - [temporal](https://github.com/temporalio/temporal/issues?q=is%3Aissue%20state%3Aopen%20is%3Apr%20author%3Adownfa11):
   - reproduced and validated a persistence retry issue affecting task delivery on MySQL. [#14066](https://github.com/temporalio/temporal/issues/14066#issuecomment-8225092975)
-- [kubernetes](https://github.com/kubernetes/website/issues?q=is%3Aissue%20is%3Apr%20author%3Adownfa11), [containerd](https://github.com/containerd/containerd/issues?q=is%3Aissue%20is%3Apr%20author%3Adownfa11)
+- [kubernetes](https://github.com/kubernetes/website/issues?q=is%3Aissue%20is%3Apr%20author%3Adownfa11)
+- [containerd](https://github.com/containerd/containerd/issues?q=is%3Aissue%20is%3Apr%20author%3Adownfa11)
+- [dbt](https://github.com/dbt-labs/dbt/issues?q=is%3Aissue%20is%3Apr%20author%3Adownfa11)
 - [argo-rollouts](https://github.com/argoproj/argo-rollouts/issues?q=is%3Aissue%20is%3Apr%20author%3Adownfa11), [argo-helm](https://github.com/argoproj/argo-helm/issues?q=is%3Aissue%20is%3Apr%20author%3Adownfa11)
 - [modern-cpp-kafka](https://github.com/morganstanley/modern-cpp-kafka/pulls?q=is%3Apr+author%3Adownfa11)
 - [yorkie](https://github.com/yorkie-team/yorkie/issues?q=is%3Aissue%20is%3Apr%20author%3Adownfa11)
