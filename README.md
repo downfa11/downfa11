@@ -2,8 +2,9 @@ Interested in distributed systems, database internals, and cloud native infrastr
 
 #### Experience:
 
-- Backend Developer, Advertising at ABLY Corp. (@banhala)
-- [![CNCF Contributor](https://img.shields.io/badge/CNCF-Contributor-1865A8?style=flat-square&logo=cncf&logoColor=white)](https://contribcard.cncf.io/downfa11)
+Backend Developer, Advertising at ABLY Corp. (@banhala)
+
+[![CNCF Contributor](https://img.shields.io/badge/CNCF-Contributor-1865A8?style=flat-square&logo=cncf&logoColor=white)](https://contribcard.cncf.io/downfa11)
   [![ArgoProj Member](https://img.shields.io/badge/ArgoProj-Member-B44720?style=flat-square&logo=argo&logoColor=white)](https://github.com/argoproj/argoproj/issues/410)
   [![Kubernetes Member](https://img.shields.io/badge/Kubernetes-Member-326CE5?style=flat-square&logo=kubernetes&logoColor=white)](https://github.com/kubernetes/org/issues/6172)
   [![cursus-io](https://img.shields.io/badge/cursus--io-Owner-38465A?style=flat-square&logo=github&logoColor=white)](https://github.com/cursus-io)
